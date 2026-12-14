@@ -43,4 +43,4 @@ I build scalable **SaaS platforms, multi-agent CRMs, and AI / WhatsApp Cloud API
 
 ### 📫 Connect with me
 - 📧 **Email:** jesuscarhuancho23@gmail.com
-- 💼 **LinkedIn:** [Add your LinkedIn URL here]
+- 💼 **LinkedIn:** www.linkedin.com/in/jesus-carhuancho-7557723b9
