@@ -13,6 +13,7 @@
   <a href="#about-me">About me</a> &nbsp;·&nbsp;
   <a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
   <a href="#more-projects">More projects</a> &nbsp;·&nbsp;
+  <a href="#code-in-numbers">Code in numbers</a> &nbsp;·&nbsp;
   <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
 </p>
@@ -34,11 +35,13 @@ I am an **AI-augmented full-stack developer** based in Lima, Peru. I build the s
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jesuuss23/WhatsApp-Api-oficial"><img src="./assets/card-whatsapp.svg" width="100%" alt="Animated chat: a customer message gets an AI reply and becomes a saved order"></a>
       <h3><a href="https://github.com/Jesuuss23/WhatsApp-Api-oficial">WhatsApp CRM</a></h3>
       <p>Customer service platform on the official WhatsApp Cloud API: real-time inbox, AI that answers and records orders, visual flows and delivery.</p>
       <p><code>Laravel 13</code> <code>Vue 3</code> <code>Inertia</code> <code>MySQL</code> <code>Redis</code></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jesuuss23/aptio-scorm"><img src="./assets/card-aptio.svg" width="100%" alt="Animated document that becomes interactive slides"></a>
       <h3><a href="https://github.com/Jesuuss23/aptio-scorm">Aptio SCORM</a></h3>
       <p>AI-powered generator that turns source material into interactive e-learning capsules, exported as SCORM packages for any LMS.</p>
       <p><code>NestJS</code> <code>React</code> <code>TypeScript</code> <code>Prisma</code> <code>BullMQ</code></p>
@@ -46,11 +49,13 @@ I am an **AI-augmented full-stack developer** based in Lima, Peru. I build the s
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jesuuss23/saas-omnicanal-ropa"><img src="./assets/card-retail.svg" width="100%" alt="Animated sales channels updating one shared stock"></a>
       <h3><a href="https://github.com/Jesuuss23/saas-omnicanal-ropa">Omnichannel Retail SaaS</a></h3>
       <p>Online store, WhatsApp sales assistant and point of sale for clothing shops, sharing one catalog, one inventory and one invoicing system.</p>
       <p><code>Spring Boot 4</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Spring AI</code></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jesuuss23/turismo_saas"><img src="./assets/card-tourism.svg" width="100%" alt="Animated plane following a travel route"></a>
       <h3><a href="https://github.com/Jesuuss23/turismo_saas">Tourism SaaS</a></h3>
       <p>CRM and ERP for travel agencies: sales pipeline, customer 360 view, approvals and executive reporting, with strict isolation between tenants.</p>
       <p><code>Laravel 13</code> <code>Next.js 15</code> <code>PostgreSQL RLS</code> <code>Horizon</code></p>
@@ -58,11 +63,13 @@ I am an **AI-augmented full-stack developer** based in Lima, Peru. I build the s
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jesuuss23/AdminPhoneStore"><img src="./assets/card-phones.svg" width="100%" alt="Animated scan of a used phone"></a>
       <h3><a href="https://github.com/Jesuuss23/AdminPhoneStore">Phone Store Platform</a></h3>
       <p>Phone e-commerce with inventory, orders, warranties and a trade-in program that uses AI to review photos of used devices.</p>
       <p><code>Spring Boot 4</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Gemini</code></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jesuuss23/chifa-mi-hogar"><img src="./assets/card-chifa.svg" width="100%" alt="Animated restaurant order moving from received to delivered"></a>
       <h3><a href="https://github.com/Jesuuss23/chifa-mi-hogar">Chifa Mi Hogar</a></h3>
       <p>Restaurant ordering platform with combos, order tracking, delivery routes, a referral program and WhatsApp notifications. Native Android admin app in development.</p>
       <p><code>Laravel 12</code> <code>Tailwind CSS</code> <code>WhatsApp API</code> <code>Kotlin</code></p>
@@ -136,6 +143,18 @@ I am an **AI-augmented full-stack developer** based in Lima, Peru. I build the s
 | [**ChifaMiHogar**](https://github.com/Jesuuss23/ChifaMiHogar) | Earlier version of the restaurant platform | Laravel, Alpine.js |
 
 </details>
+
+---
+
+## Code in numbers
+
+<p align="center">
+  <img src="./assets/languages.svg" width="100%" alt="Bar chart of languages by lines of code: TypeScript 41.5%, PHP 37.9%, Java 6.1%, Blade 4.9%, Vue 3.6%, other 6.0%.">
+</p>
+
+<p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="Column chart of commits by month. The peak is November 2026 with 413 commits, followed by December with 254 and October with 100.">
+</p>
 
 ---
 
