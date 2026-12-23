@@ -64,8 +64,8 @@ I am an **AI-augmented full-stack developer** based in Lima, Peru. I build the s
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Jesuuss23/chifa-mi-hogar">Chifa Mi Hogar</a></h3>
-      <p>Restaurant ordering platform with combos, order tracking, delivery routes, a referral program and WhatsApp notifications.</p>
-      <p><code>Laravel 12</code> <code>Tailwind CSS</code> <code>Leaflet</code> <code>WhatsApp API</code></p>
+      <p>Restaurant ordering platform with combos, order tracking, delivery routes, a referral program and WhatsApp notifications. Native Android admin app in development.</p>
+      <p><code>Laravel 12</code> <code>Tailwind CSS</code> <code>WhatsApp API</code> <code>Kotlin</code></p>
     </td>
   </tr>
 </table>
